@@ -22,7 +22,7 @@ Côté technique, j'associe la performance de **Go** pour les services concurren
 const mike = {
   role:       "Ingénieur logiciel @ LucidForge Africa · Back-End Engineer & Architect",
   jour:       "Développeur d'Application, volontaire international (programme T.A.I de l'UEMOA) @ Jilmonde Consulting (Dakar)",
-  benevole:   "Owner du pôle 3, app Flutter de check-in @ Africa Power Platform",
+  benevole:   ["Owner du pôle 3, app Flutter de check-in @ Africa Power Platform", "Contributeur open source @ codehubbers"],
   focus:      ["Systèmes distribués", "Event Sourcing / CQRS", "Souveraineté des données"],
   apprend:    ["Kubernetes", "Kafka Streams", "Go concurrency avancée"],
   devise:     "Du cahier des charges au déploiement.",
@@ -73,6 +73,8 @@ outils_ia:   [Claude Code, OpenCode, Windsurf, Ollama]
 
 | Dépôt | Stack | Description |
 |:--|:--|:--|
+| [**OrbitOS**](https://github.com/codehubbers/OrbitOS) · codehubbers | `Next.js` `Service Worker` `Playwright` | Bureau dans le navigateur : ma contribution, le mode hors ligne et l'application installable (PWA), avec des mises à jour synchronisées entre onglets ([PR #213](https://github.com/codehubbers/OrbitOS/pull/213), en relecture) |
+| [**next-step-ai**](https://github.com/codehubbers/next-step-ai) · codehubbers | `LLM` `RAG` | Conseiller d'admission par IA pour lycéens internationaux : [proposition d'architecture](https://github.com/codehubbers/next-step-ai/discussions/1) (choix des écoles fondé sur les données, passerelle LLM) |
 | [**lfa-cli-ai**](https://github.com/MikeCHOKKI/lfa-cli-ai) | `Go` `Cobra` `Bubbletea` | CLI d'installation et de configuration d'OpenCode |
 | [**lfa-cli-ui**](https://github.com/MikeCHOKKI/lfa-cli-ui) | `React` `Vite` `Tailwind` | Site de présentation du CLI |
 | [**php-auth**](https://github.com/MikeCHOKKI/php-auth) | `PHP 8` `PostgreSQL` `Docker` | RBAC granulaire + JWT RS256, rotation des refresh tokens |
@@ -86,6 +88,7 @@ outils_ia:   [Claude Code, OpenCode, Windsurf, Ollama]
 ## `$ history --career`
 
 ```console
+2026-12 → …        Contributeur open source     codehubbers           à distance
 2026-11 → …        Bénévole, owner du pôle 3    Africa Power Platform Togo, à distance
 2026-02 → …        Ingénieur logiciel           LucidForge Africa     Cotonou, BJ
 2026-05 → …        Volontaire TAI, développeur  Jilmonde Consulting   Dakar, SN
